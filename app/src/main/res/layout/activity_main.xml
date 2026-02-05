@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="#F5F5F5">
+
+    <!-- Buttons Grid -->
+    <EditText
+        android:id="@+id/etInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="0"
+        android:textSize="24sp"
+        android:padding="12dp"
+        android:inputType="none"
+        android:background="@android:color/transparent" />
+
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_="20dp"
+        android:layout_marginLeft="200dp"
+        android:gravity="center"
+        android:text="0.0"
+        android:textColor="#3F51B5"
+        android:textSize="36sp" />
+
+    <GridLayout
+        android:id="@+id/gridLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="4"
+        android:rowCount="5"
+        android:layout_marginBottom="1dp"
+        android:layout_marginTop="300dp">
+
+
+        <!-- Row 1 -->
+        <Button android:text="1" style="@style/CalcButton"/>
+        <Button android:text="2" style="@style/CalcButton"/>
+        <Button android:text="3" style="@style/CalcButton"/>
+        <Button android:text="+" style="@style/CalcButton"/>
+
+        <!-- Row 2 -->
+        <Button android:text="4" style="@style/CalcButton"/>
+
+        <Button android:text="6" style="@style/CalcButton"/>
+
+        <!-- Row 3 -->
+
+        <Button
+            style="@style/CalcButton"
+            android:layout_row="0"
+            android:layout_column="11"
+            android:text="-" />
+
+        <Button
+            style="@style/CalcButton"
+            android:layout_row="0"
+            android:layout_column="3"
+            android:text="7" />
+
+        <Button android:text="8" style="@style/CalcButton"/>
+        <Button android:text="9" style="@style/CalcButton"/>
+        <Button android:text="*" style="@style/CalcButton"/>
+
+        <!-- Row 4 -->
+        <Button android:text="." style="@style/CalcButton"/>
+        <Button android:text="0" style="@style/CalcButton"/>
+        <Button android:text="=" style="@style/CalcButton"/>
+        <Button android:text="/" style="@style/CalcButton"/>
+
+    </GridLayout>
+
+    <!-- Clear Button -->
+    <Button
+        android:id="@+id/btnClear"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CLEAR"
+        android:layout_marginTop="10dp"/>
+
+    <Button
+        style="@style/CalcButton"
+        android:text="5" />
+
+</LinearLayout>
